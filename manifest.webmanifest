@@ -1,0 +1,33 @@
+{
+  "name": "XIFINANCE — Personal Finance & Investment Tracker",
+  "short_name": "XIFINANCE",
+  "description": "Aplikasi pencatatan keuangan pribadi, alokasi otomatis 6 kategori, tujuan tabungan, dan pelacak investasi lokal (offline-first).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0F2A24",
+  "theme_color": "#0F2A24",
+  "lang": "id",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="XIFINANCE Logo">
+  <rect x="6" y="6" width="108" height="108" rx="26" fill="#173B32" stroke="#D8C28A" stroke-opacity="0.35" stroke-width="2"/>
+  <line x1="34" y1="34" x2="86" y2="86" stroke="#D8C28A" stroke-width="9" stroke-linecap="round"/>
+  <line x1="34" y1="86" x2="86" y2="34" stroke="#F2EEE3" stroke-width="9" stroke-linecap="round"/>
+  <polygon points="86,25 95,34 86,43 77,34" fill="#D8C28A"/>
+  <rect x="38" y="96" width="44" height="4" rx="2" fill="#D8C28A" fill-opacity="0.45"/>
+</svg>
